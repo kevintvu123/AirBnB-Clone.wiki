@@ -1,13 +1,3 @@
-# AirBnB Clone
-
-## Database Schema Design
-
-![airbnb-dbdiagram]
-
-[airbnb-dbdiagram]: ./assets/img/airbnb_dbdiagram.png
-
-## API Documentation
-
 ## USER AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
