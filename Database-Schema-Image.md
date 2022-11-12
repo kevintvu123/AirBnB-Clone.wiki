@@ -1,0 +1,1 @@
+![AirClone DB Schema Image](https://github.com/kevintvu123/API-project/raw/main/backend/assets/img/airbnb_dbdiagram.png)
